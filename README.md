@@ -5,6 +5,7 @@
 
 ## Table of Contents
 * [PowerBI Dashboard](#PowerBI-dashboard)
+* [PowerPoint](#PowerPoint-Link)
 * [Project Motivation](#Project-Motivation)
 * [Key Questions Explored](#Key-Questions-Explored)
 * [Data Preparation and Normalization](#Data-Preparation-and-Normalization)
@@ -13,8 +14,11 @@
 * [Data Sources](#data-sources)
 * [Conclusion](#conclusion)
 
+
+## PowerPoint Link
+- [National Park PowerPoint](https://1drv.ms/p/c/49f972fb97a82c53/IQBNUVPjq9QbRrMA9sh0HbUdARH6JDUJK7O7ofN45eqWhf8?e=hmw45s)
 ## PowerBI Dashboard
-Link: https://app.powerbi.com/groups/me/reports/da0da4ee-a8cf-46f4-80c3-e255917757a0/22064a2e9ec4e7fa8d71?experience=power-bi
+- [PowerBI Dashboard](https://app.powerbi.com/groups/me/reports/da0da4ee-a8cf-46f4-80c3-e255917757a0/22064a2e9ec4e7fa8d71?experience=power-bi)
 
 ## Project Motivation:
 As someone who enjoys outdoor recreation and visiting national parks, I was curious about the impact of increasing visitor numbers on safety. Having seen reports of accidents and fatalities, I wanted to explore trends in visitation and deaths, identifying which parks are most affected and why. This project focuses on top parks for visitation and fatalities, examining push factors like park hazards and pull factors like popularity and infrastructure.
